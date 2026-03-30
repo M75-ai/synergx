@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useAuth } from '../context/AuthContext'
-import Groq from 'groq-sdk'
+import Groq from 'groq-sdk/index.js'
 
 const groq = new Groq({
   apiKey: import.meta.env.VITE_GROQ_API_KEY,
